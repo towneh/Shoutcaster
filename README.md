@@ -31,6 +31,8 @@ Open the options from **Settings > AddOns > Shoutcaster**, or type `/scast`
 | Challenging Shout | `AOE TAUNT!` |
 | Shield Wall | `SHIELD WALL ACTIVE!` |
 | Last Stand | `LAST STAND ACTIVE!` |
+| Retaliation | `RETALIATION ACTIVE!` |
+| Recklessness | `RECKLESSNESS ACTIVE!` |
 | Shield Bash or Pummel interrupts | `Interrupted <enemy> (<spell>)` |
 | Shield Bash or Pummel hits a caster without interrupting | `<spell> parried by <enemy>` (or dodged, blocked and so on), or `<spell> failed on <enemy>` |
 
@@ -90,9 +92,9 @@ failed interrupts, which show on screen.
 | `/scast announce test` | Show a sample alert on your screen |
 
 Rows are `taunt`, `mockingBlow`, `challengingShout`, `shieldWall`,
-`lastStand`, `shieldBashInterrupted`, `shieldBashMissed`, `pummelInterrupted`
-and `pummelMissed`. Columns are `group`, `party`, `rw`, `say`, `yell`, `me`
-and `screen`.
+`lastStand`, `retaliation`, `recklessness`, `shieldBashInterrupted`,
+`shieldBashMissed`, `pummelInterrupted` and `pummelMissed`. Columns are
+`group`, `party`, `rw`, `say`, `yell`, `me` and `screen`.
 
 ## Reminders
 

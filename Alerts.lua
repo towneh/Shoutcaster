@@ -43,6 +43,10 @@ local ROWS = {
       tooltip = "\"SHIELD WALL ACTIVE!\" when you cast it." },
     { key = "lastStand", group = "Cooldowns", label = "Last Stand",
       tooltip = "\"LAST STAND ACTIVE!\" when you cast it." },
+    { key = "retaliation", group = "Cooldowns", label = "Retaliation",
+      tooltip = "\"RETALIATION ACTIVE!\" when you cast it." },
+    { key = "recklessness", group = "Cooldowns", label = "Recklessness",
+      tooltip = "\"RECKLESSNESS ACTIVE!\" when you cast it." },
     { key = "shieldBashInterrupted", group = "Interrupts", label = "Shield Bash interrupted",
       tooltip = "\"Interrupted <enemy> (Shield Bash)\" when it stops a cast." },
     { key = "shieldBashMissed", group = "Interrupts", label = "Shield Bash missed",
@@ -55,7 +59,7 @@ local ROWS = {
 
 local GROUP_DEFAULTS = {
     taunt = "group screen", mockingBlow = "group screen", challengingShout = "group",
-    shieldWall = "group", lastStand = "group",
+    shieldWall = "group", lastStand = "group", retaliation = "group", recklessness = "group",
     shieldBashInterrupted = "group", shieldBashMissed = "group screen",
     pummelInterrupted = "group", pummelMissed = "group screen",
 }
@@ -66,7 +70,7 @@ local DEFAULTS = {
     pvp = { shieldBashMissed = "screen", pummelMissed = "screen" },
     raid = {
         taunt = "group rw screen", mockingBlow = "group rw screen", challengingShout = "group rw",
-        shieldWall = "group rw", lastStand = "group rw",
+        shieldWall = "group rw", lastStand = "group rw", retaliation = "group rw", recklessness = "group rw",
         shieldBashInterrupted = "party", shieldBashMissed = "party screen",
         pummelInterrupted = "party", pummelMissed = "party screen",
     },
@@ -106,6 +110,8 @@ local SPELLS = {
     [1161] = "challengingShout",
     [871] = "shieldWall",
     [12975] = "lastStand",
+    [20230] = "retaliation",
+    [1719] = "recklessness",
     [72] = "shieldBash", [1671] = "shieldBash", [1672] = "shieldBash",
     [6552] = "pummel", [6554] = "pummel",
 }
@@ -114,6 +120,8 @@ local CAST_TEXT = {
     challengingShout = "AOE TAUNT!",
     shieldWall = "SHIELD WALL ACTIVE!",
     lastStand = "LAST STAND ACTIVE!",
+    retaliation = "RETALIATION ACTIVE!",
+    recklessness = "RECKLESSNESS ACTIVE!",
 }
 
 local RESIST_TEXT = {
