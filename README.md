@@ -1,11 +1,14 @@
 # Shoutcaster
 
-Tank and interrupt announcements and a Battle Shout reminder for warriors in
-WoW Forever.
+Taunt, cooldown and interrupt announcements and a Battle Shout reminder for
+warriors in WoW Forever.
 
-Shoutcaster calls out what your warrior does. It tells your group when a taunt
-is resisted, an interrupt misses or Shield Wall goes up, and it reminds you
-before Battle Shout runs out, even mid-fight.
+Shoutcaster tells your group when a taunt is resisted, an interrupt lands or
+fails, or you use a cooldown such as Shield Wall or Retaliation. It also
+reminds you before Battle Shout runs out, even mid-fight.
+
+The game stops addons sending chat messages during boss fights, so those
+announcements show on your own screen instead.
 
 This addon is built around the more restrictive Forever addon rules, the same
 [combat addon rules Blizzard introduced with
@@ -73,7 +76,8 @@ Each page is a grid with a row for each message, grouped into **Taunts**,
 
 Tick any mix. Ticking **Group** and **Party** together posts once in a party,
 because a message never goes to the same channel twice. If the game blocks
-addon chat, the message shows on your screen instead. **Copy from...** at the
+addon chat, as it does in boss fights, the message shows on your screen
+instead. It only plays a sound if **Screen** is ticked. **Copy from...** at the
 bottom of each page copies another location's ticks.
 
 Out of the box, everything goes to group chat in the open world and dungeons,
