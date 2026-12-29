@@ -8,9 +8,9 @@ ns.profileDefaults.reminders = {
     battleShout = true,
     warnAt = 15,
     outOfCombat = "instances",
-    sound = "chime",
-    pos = { x = 0, y = -120 },
-    scale = 100,
+    sound = "bubble",
+    pos = { x = 0, y = 250 },
+    scale = 150,
 }
 
 -- Ranks 7 down to 1; the buff carries the same ID as the cast.

@@ -44,8 +44,8 @@ lands counts as your interrupt. The game hides which spell was interrupted,
 and the message names only the enemy. A Shield Bash or Pummel on an enemy that
 isn't casting stays quiet.
 
-Announcements shown on screen play a short chime. You can swap it for Bell,
-Pluck, Bubble, Marimba or nothing under **On-screen alert sound** on the main
+Announcements shown on screen play a short pluck. You can swap it for Chime,
+Bell, Bubble, Marimba or nothing under **On-screen alert sound** on the main
 options page, and you'll hear each one as you pick it. **Test alert**
 shows a sample on your screen.
 
@@ -78,9 +78,9 @@ bottom of each page copies another location's ticks.
 
 Out of the box, everything goes to group chat in the open world and dungeons,
 with resisted taunts and failed interrupts also shown on screen. Raid
-instances add a raid warning for taunts and cooldowns, and send interrupts to
-your subgroup rather than the whole raid. Battlegrounds stay quiet apart from
-failed interrupts, which show on screen.
+instances add a raid warning for taunts, Shield Wall and Last Stand, and send
+interrupts to your subgroup rather than the whole raid. Battlegrounds stay out
+of chat, with resisted taunts and failed interrupts shown on screen.
 
 | Command | Effect |
 | --- | --- |
@@ -115,10 +115,10 @@ The settings are under **Reminders** on the main options page:
 | **Battle Shout** | On | Warriors only; the settings below need it ticked |
 | **Warn when under** | 15 seconds | 0 to 60. At 0 the icon shows only once the shout has run out |
 | **Out of combat** | In instances | Also Always or Never. Hidden while you're resting in a city or inn. In combat it always shows when needed |
-| **Sound** | Chime | Plays once as the icon appears. Same list as the on-screen alert sound |
+| **Sound** | Bubble | Plays once as the icon appears. Same list as the on-screen alert sound |
 | **Unlock to move** | Off | Shows the icon as "Drag to move" so you can place it; a reload locks it again |
-| **Icon size** | 100% | 50% to 200%. The icon stays centred on the same spot |
-| **Horizontal offset**, **Vertical offset** | 0 and -120 | Distance from the centre of the screen |
+| **Icon size** | 150% | 50% to 200%. The icon stays centred on the same spot |
+| **Horizontal offset**, **Vertical offset** | 0 and 250 | Distance from the centre of the screen |
 
 Offsets count from the centre of the screen, and 200 and -200 sit the same
 distance either side of it. The sliders reach the screen edges at any

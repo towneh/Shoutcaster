@@ -67,16 +67,16 @@ local GROUP_DEFAULTS = {
 local DEFAULTS = {
     world = GROUP_DEFAULTS,
     dungeon = GROUP_DEFAULTS,
-    pvp = { shieldBashMissed = "screen", pummelMissed = "screen" },
+    pvp = { taunt = "screen", mockingBlow = "screen", shieldBashMissed = "screen", pummelMissed = "screen" },
     raid = {
         taunt = "group rw screen", mockingBlow = "group rw screen", challengingShout = "group rw",
-        shieldWall = "group rw", lastStand = "group rw", retaliation = "group rw", recklessness = "group rw",
+        shieldWall = "group rw", lastStand = "group rw", retaliation = "group", recklessness = "group",
         shieldBashInterrupted = "party", shieldBashMissed = "party screen",
         pummelInterrupted = "party", pummelMissed = "party screen",
     },
 }
 
-ns.profileDefaults.alerts = { enabled = true, sound = "chime", locations = {} }
+ns.profileDefaults.alerts = { enabled = true, sound = "pluck", locations = {} }
 for _, location in ipairs(LOCATIONS) do
     local rows = {}
     for _, row in ipairs(ROWS) do
