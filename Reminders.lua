@@ -34,6 +34,8 @@ local db
 local events = CreateFrame("Frame")
 local frame
 local expiry, duration = 0, DEFAULT_DURATION
+-- Other warriors' shouts can last longer than ours.
+local ownDuration = DEFAULT_DURATION
 local inCombat, inEncounter = false, false
 local settleUntil = 0
 local generation = 0
@@ -56,7 +58,11 @@ local function readAura()
             local expires, length = aura.expirationTime, aura.duration
             if issecret(expires) or type(expires) ~= "number" or expires <= 0 then return end
             expiry = expires
-            if not issecret(length) and type(length) == "number" and length > 0 then duration = length end
+            if not issecret(length) and type(length) == "number" and length > 0 then
+                duration = length
+                local source = aura.sourceUnit
+                if not issecret(source) and source == "player" then ownDuration = length end
+            end
             return
         end
     end
@@ -216,6 +222,7 @@ end
 events:SetScript("OnEvent", function(_, event, _, _, spellID)
     if event == "UNIT_SPELLCAST_SUCCEEDED" then
         if spellID ~= nil and not issecret(spellID) and IS_RANK[spellID] then
+            duration = ownDuration
             expiry = GetTime() + duration
             schedule()
         end
